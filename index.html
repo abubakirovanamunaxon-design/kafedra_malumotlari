@@ -3,6 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Andijon davlat universiteti Kompyuter injiniringi kafedrasi: 60610503 ta’lim yo‘nalishi, fanlar, professor-o‘qituvchilar va qabul ma’lumotlari.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kompyuter injiniringi kafedrasi | ADU">
+    <meta property="og:description" content="Kafedra mudiri, o‘qituvchilar jamoasi, fanlar va aloqa ma’lumotlari.">
+    <meta property="og:url" content="https://abubakirovanamunaxon-design.github.io/kafedra_malumotlari/">
     <title>Kompyuter injiniringi kafedrasi | ADU</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -71,7 +76,20 @@
                 Kartochka ustiga bosib, kafedra mudiri va o‘qituvchilar haqidagi ma’lumotlarni batafsil ko‘ring.
             </p>
 
+            <div class="faculty-toolbar" id="facultyToolbar">
+                <input type="search" id="facultySearch" placeholder="Ism, unvon yoki telefon bo‘yicha qidirish..." aria-label="O‘qituvchilarni qidirish">
+                <div class="filter-pills" role="group" aria-label="Lavozim filtri">
+                    <button type="button" class="filter-btn is-active" data-role="all">Barchasi</button>
+                    <button type="button" class="filter-btn" data-role="mudir">Mudir</button>
+                    <button type="button" class="filter-btn" data-role="dotsent">Dotsent</button>
+                    <button type="button" class="filter-btn" data-role="oqituvchi">O‘qituvchi</button>
+                </div>
+            </div>
+
             <div class="head-card detail-trigger"
+                 data-role="mudir"
+                 data-phone="+998 90 169 99 88"
+                 data-email="iqboljon_ovxunov@adu.uz"
                  data-title="Ovxunov Iqboljon Abdunabiyevich"
                  data-subtitle="Kafedra mudiri • Pedagogika fanlari falsafa doktori (PhD), dotsent"
                  data-meta="Qabul kunlari: Dushanba–Juma, 8:00–16:00"
@@ -88,7 +106,7 @@
             </div>
 
             <div class="teachers-grid">
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="dotsent"
                      data-title="Umarova Ra’noxon Ubaydullayevna"
                      data-subtitle="Dotsent • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -101,7 +119,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="dotsent"
                      data-title="Yunusov Odiljon Pozilovich"
                      data-subtitle="Dotsent • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -114,7 +132,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Komilov Shoxnurbek Madaminjon o‘g‘li"
                      data-subtitle="Amaliyotchi o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -127,20 +145,20 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi" data-phone="+998 93 570 25 10"
                      data-title="Hakimov Bahtiyorjon Muzaffar o‘g‘li"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
-                     data-meta="Telefon: +998 (93) 570-25-10"
+                     data-meta="Telefon: +998 93 570 25 10"
                      data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
                      data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
                     <div class="avatar">HB</div>
                     <h3>Hakimov Bahtiyorjon Muzaffar o‘g‘li</h3>
                     <p class="degree">Professor-o‘qituvchi</p>
-                    <p class="subject">Tel: +998 (93) 570-25-10</p>
+                    <p class="subject">Tel: +998 93 570 25 10</p>
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Jo‘rayev Muhammadjon Durbek o‘g‘li"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -153,7 +171,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Turg‘unov Muhammadaziz Baxtiyorjon o‘g‘li"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -166,7 +184,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Sayidova Nigora Komildjonovna"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -179,7 +197,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Mamadaliyev Xusanbek Ulug‘bek o‘g‘li"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -192,7 +210,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Badalxodjayev To‘lqinjon Ikramiddinovich"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -205,7 +223,7 @@
                     <span class="read-more">Batafsil →</span>
                 </div>
 
-                <div class="teacher-card detail-trigger"
+                <div class="teacher-card detail-trigger" data-role="oqituvchi"
                      data-title="Abdusamatov Samandarjon Ro‘zimaxammad o‘g‘li"
                      data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
                      data-meta="Andijon davlat universiteti"
@@ -254,8 +272,15 @@
             <h2>Yangiliklar va ma’lumotlar</h2>
             <p class="section-desc">Kartochkani bosib, kafedra yo‘nalishlari va fanlari haqida batafsil o‘qing.</p>
 
+            <div class="filter-pills" id="newsFilters" role="group" aria-label="Yangiliklar filtri">
+                <button type="button" class="filter-btn is-active" data-news-filter="all">Barchasi</button>
+                <button type="button" class="filter-btn" data-news-filter="talim">Ta’lim</button>
+                <button type="button" class="filter-btn" data-news-filter="fanlar">Fanlar</button>
+                <button type="button" class="filter-btn" data-news-filter="qabul">Qabul</button>
+            </div>
+
             <div class="news-grid">
-                <article class="news-card detail-trigger"
+                <article class="news-card detail-trigger" data-news-tag="talim"
                          data-title="60610503 – Kompyuter injiniringi yo‘nalishi"
                          data-subtitle="Ta’lim yo‘nalishi"
                          data-meta="Kunduzgi • Sirtqi • Kechki • Masofaviy"
@@ -267,7 +292,7 @@
                     <span class="read-more">Batafsil →</span>
                 </article>
 
-                <article class="news-card detail-trigger"
+                <article class="news-card detail-trigger" data-news-tag="fanlar"
                          data-title="O‘qitiladigan maxsus fanlar majmuasi"
                          data-subtitle="O‘quv jarayoni"
                          data-meta="Kompyuter injiniringi kafedrasi"
@@ -279,7 +304,7 @@
                     <span class="read-more">Batafsil →</span>
                 </article>
 
-                <article class="news-card detail-trigger"
+                <article class="news-card detail-trigger" data-news-tag="qabul"
                          data-title="Kafedra mudiri bilan bog‘lanish va qabul"
                          data-subtitle="Ma’muriyat"
                          data-meta="Dushanba–Juma, 8:00–16:00"
@@ -317,12 +342,12 @@
                     </div>
                 </div>
 
-                <form class="contact-form" onsubmit="sendMessage(event)">
-                    <input type="text" placeholder="Ismingiz va familiyangiz" required>
-                    <input type="text" placeholder="Telefon raqam yoki elektron pochta" required>
-                    <textarea rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+                <form class="contact-form" id="contactForm" onsubmit="sendMessage(event)">
+                    <input type="text" name="name" placeholder="Ismingiz va familiyangiz" required>
+                    <input type="text" name="contact" placeholder="Telefon raqam yoki elektron pochta" required>
+                    <textarea name="message" rows="4" placeholder="Xabaringizni yozing..." required></textarea>
                     <button type="submit" class="hero-btn">Xabarni yuborish</button>
-                    <p id="form-status" class="form-status"></p>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                 </form>
             </div>
         </section>
@@ -342,6 +367,12 @@
             <div class="modal-divider"></div>
             <p id="modalBody" class="modal-body"></p>
             <p id="modalExtra" class="modal-extra"></p>
+
+            <div class="modal-actions" id="modalCopyActions">
+                <button type="button" id="copyPhoneBtn" data-copy="">Telni nusxalash</button>
+                <button type="button" id="copyEmailBtn" data-copy="">Emailni nusxalash</button>
+                <span id="copyStatus" role="status" aria-live="polite"></span>
+            </div>
         </div>
     </div>
 
