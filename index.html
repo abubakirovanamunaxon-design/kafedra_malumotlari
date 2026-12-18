@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kompyuter injiniringi kafedrasi | ADU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-light">
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">ADU</span>
+            <div>
+                <h2>ANDIJON DAVLAT UNIVERSITETI</h2>
+                <p>Sun’iy intellekt va raqamli texnologiyalar fakulteti</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#about">Kafedra haqida</a>
+            <a href="#teachers">O‘qituvchilar</a>
+            <a href="#education">Ta’lim</a>
+            <a href="#news">Yangiliklar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+
+        <button type="button" id="themeToggle" class="theme-btn" onclick="toggleTheme()">
+            🌙 Tungi rejim
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">SUN’IY INTELLEKT VA RAQAMLI TEXNOLOGIYALAR</span>
+                <h1>Kelajakni <span>texnologiyalar</span> bilan yarating!</h1>
+                <p>
+                    Andijon davlat universiteti Kompyuter injiniringi
+                    kafedrasining axborot veb-sahifasiga xush kelibsiz.
+                </p>
+                <div class="hero-actions">
+                    <a href="#teachers" class="hero-btn">Jamoamiz bilan tanishish →</a>
+                    <a href="#about" class="hero-btn-outline">Kafedra haqida</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="tech-circle">AI</div>
+                <div class="tech-card card-one">01 / INNOVATION</div>
+                <div class="tech-card card-two">02 / TECHNOLOGY</div>
+                <div class="tech-card card-three">03 / EDUCATION</div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="section-label">BIZ HAQIMIZDA</div>
+            <h2>Kompyuter injiniringi kafedrasi</h2>
+            <p class="section-desc">
+                Kompyuter injiniringi kafedrasi zamonaviy kompyuter tizimlari, dasturiy ta’minot,
+                apparat vositalari va ularning o‘zaro integratsiyasini o‘rganish hamda malakali
+                mutaxassislar tayyorlash bilan shug‘ullanadi.
+            </p>
+        </section>
+
+        <section class="teachers" id="teachers">
+            <div class="section-label">JAMOAMIZ</div>
+            <h2>Kafedra mudiri va professor-o‘qituvchilar</h2>
+            <p class="section-desc">
+                Kartochka ustiga bosib, kafedra mudiri va o‘qituvchilar haqidagi ma’lumotlarni batafsil ko‘ring.
+            </p>
+
+            <div class="head-card detail-trigger"
+                 data-title="Ovxunov Iqboljon Abdunabiyevich"
+                 data-subtitle="Kafedra mudiri • Pedagogika fanlari falsafa doktori (PhD), dotsent"
+                 data-meta="Qabul kunlari: Dushanba–Juma, 8:00–16:00"
+                 data-body="Andijon davlat universiteti Kompyuter injiniringi kafedrasi mudiri. Ilmiy faoliyat yo‘nalishlarida virtual ta’lim muhiti va zamonaviy kompyuter texnologiyalarini ta’lim jarayoniga tatbiq etish masalalari bilan shug‘ullanadi."
+                 data-extra="Telefon: +998 90 169 99 88 • Pochta: iqboljon_ovxunov@adu.uz">
+                <div class="avatar head-avatar">OI</div>
+                <div class="head-info">
+                    <span class="role-badge">KAFEDRA MUDIRI</span>
+                    <h3>Ovxunov Iqboljon Abdunabiyevich</h3>
+                    <p class="degree">Pedagogika fanlari falsafa doktori (PhD), dotsent</p>
+                    <p class="short-bio">Qabul kunlari: Dushanba–Juma, 8:00–16:00 • Tel: +998 90 169 99 88</p>
+                    <span class="read-more">Batafsil ma’lumot olish →</span>
+                </div>
+            </div>
+
+            <div class="teachers-grid">
+                <div class="teacher-card detail-trigger"
+                     data-title="Umarova Ra’noxon Ubaydullayevna"
+                     data-subtitle="Dotsent • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi (dotsent)."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">UR</div>
+                    <h3>Umarova Ra’noxon Ubaydullayevna</h3>
+                    <p class="degree">Dotsent</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Yunusov Odiljon Pozilovich"
+                     data-subtitle="Dotsent • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi (dotsent)."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">YO</div>
+                    <h3>Yunusov Odiljon Pozilovich</h3>
+                    <p class="degree">Dotsent</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Komilov Shoxnurbek Madaminjon o‘g‘li"
+                     data-subtitle="Amaliyotchi o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi amaliyotchi o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">KSh</div>
+                    <h3>Komilov Shoxnurbek Madaminjon o‘g‘li</h3>
+                    <p class="degree">Amaliyotchi o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Hakimov Bahtiyorjon Muzaffar o‘g‘li"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Telefon: +998 (93) 570-25-10"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">HB</div>
+                    <h3>Hakimov Bahtiyorjon Muzaffar o‘g‘li</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Tel: +998 (93) 570-25-10</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Jo‘rayev Muhammadjon Durbek o‘g‘li"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">JM</div>
+                    <h3>Jo‘rayev Muhammadjon Durbek o‘g‘li</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Turg‘unov Muhammadaziz Baxtiyorjon o‘g‘li"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">TM</div>
+                    <h3>Turg‘unov Muhammadaziz Baxtiyorjon o‘g‘li</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Sayidova Nigora Komildjonovna"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">SN</div>
+                    <h3>Sayidova Nigora Komildjonovna</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Mamadaliyev Xusanbek Ulug‘bek o‘g‘li"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">MX</div>
+                    <h3>Mamadaliyev Xusanbek Ulug‘bek o‘g‘li</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Badalxodjayev To‘lqinjon Ikramiddinovich"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">BT</div>
+                    <h3>Badalxodjayev To‘lqinjon Ikramiddinovich</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+
+                <div class="teacher-card detail-trigger"
+                     data-title="Abdusamatov Samandarjon Ro‘zimaxammad o‘g‘li"
+                     data-subtitle="Professor-o‘qituvchi • Kompyuter injiniringi kafedrasi"
+                     data-meta="Andijon davlat universiteti"
+                     data-body="Kompyuter injiniringi kafedrasi professor-o‘qituvchisi."
+                     data-extra="Kafedra: Kompyuter injiniringi kafedrasi">
+                    <div class="avatar">AS</div>
+                    <h3>Abdusamatov Samandarjon Ro‘zimaxammad o‘g‘li</h3>
+                    <p class="degree">Professor-o‘qituvchi</p>
+                    <p class="subject">Kompyuter injiniringi kafedrasi</p>
+                    <span class="read-more">Batafsil →</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section" id="education">
+            <div class="section-label">TA’LIM YO‘NALISHLARI VA FANLAR</div>
+            <h2>60610503 – Kompyuter injiniringi</h2>
+            <p class="section-desc">
+                Yo‘nalish bo‘yicha ta’lim shakllari: Kompyuter injiniringi, AT-servis va Multimedia texnologiyalari
+                (kunduzgi, sirtqi, kechki, masofaviy).
+            </p>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <span>01</span>
+                    <h3>Kompyuter va tizim arxitekturasi</h3>
+                    <p>Algoritmlar nazariyasi, Kompyuter arxitekturasi, Raqamli tuzilmalarni loyihalashga kirish, Mikrokontroller va dasturlash.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>02</span>
+                    <h3>Dasturlash va bulutli tizimlar</h3>
+                    <p>C++ va apparat vositalarini boshqarish, Mobil ilovalarni ishlab chiqish, Bulutli texnologiyalar, DevOps asoslari.</p>
+                </div>
+
+                <div class="info-card">
+                    <span>03</span>
+                    <h3>Ma’lumotlar va intellektual tahlil</h3>
+                    <p>Ma’lumotlar bazasi va Data Mining, Mashinali o‘qitish nazariyasi, Katta ma’lumotlar texnologiyalari, IoT va sun’iy intellekt integratsiyasi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="news" id="news">
+            <div class="section-label">KAFEDRA HAYOTI</div>
+            <h2>Yangiliklar va ma’lumotlar</h2>
+            <p class="section-desc">Kartochkani bosib, kafedra yo‘nalishlari va fanlari haqida batafsil o‘qing.</p>
+
+            <div class="news-grid">
+                <article class="news-card detail-trigger"
+                         data-title="60610503 – Kompyuter injiniringi yo‘nalishi"
+                         data-subtitle="Ta’lim yo‘nalishi"
+                         data-meta="Kunduzgi • Sirtqi • Kechki • Masofaviy"
+                         data-body="Kafedrada «Kompyuter injiniringi», «AT-servis» va «Multimedia texnologiyalari» yo‘nalishlari bo‘yicha kadrlar tayyorlanadi."
+                         data-extra="Fakultet: Sun’iy intellekt va raqamli texnologiyalar fakulteti">
+                    <span class="news-date">Ta’lim</span>
+                    <h3>60610503 – Kompyuter injiniringi yo‘nalishi</h3>
+                    <p>Kunduzgi, sirtqi, kechki va masofaviy shakllarda ta’lim yo‘nalishlari...</p>
+                    <span class="read-more">Batafsil →</span>
+                </article>
+
+                <article class="news-card detail-trigger"
+                         data-title="O‘qitiladigan maxsus fanlar majmuasi"
+                         data-subtitle="O‘quv jarayoni"
+                         data-meta="Kompyuter injiniringi kafedrasi"
+                         data-body="Talabalarga algoritmlar nazariyasi, kompyuter arxitekturasi, dasturlash tillari, mobil va veb texnologiyalar, bulutli texnologiyalar, ma’lumotlar bazasi hamda sun’iy intellektga oid fanlar o‘qitiladi."
+                         data-extra="Manba: ADU rasmiy sahifasi">
+                    <span class="news-date">Fanlar</span>
+                    <h3>O‘qitiladigan maxsus fanlar majmuasi</h3>
+                    <p>Dasturlash, tarmoqlar, ma’lumotlar bazasi va zamonaviy texnologiyalar...</p>
+                    <span class="read-more">Batafsil →</span>
+                </article>
+
+                <article class="news-card detail-trigger"
+                         data-title="Kafedra mudiri bilan bog‘lanish va qabul"
+                         data-subtitle="Ma’muriyat"
+                         data-meta="Dushanba–Juma, 8:00–16:00"
+                         data-body="Kafedra mudiri Ovxunov Iqboljon Abdunabiyevich bilan o‘quv va ilmiy masalalar bo‘yicha belgilangan qabul vaqtida yoki elektron pochta/telefon orqali bog‘lanish mumkin."
+                         data-extra="Tel: +998 90 169 99 88 • iqboljon_ovxunov@adu.uz">
+                    <span class="news-date">Qabul</span>
+                    <h3>Kafedra mudiri bilan bog‘lanish va qabul</h3>
+                    <p>Qabul kunlari: Dushanba–Juma, 8:00–16:00...</p>
+                    <span class="read-more">Batafsil →</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="section-label">BIZ BILAN BOG‘LANING</div>
+            <h2>Aloqa va manzil</h2>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>Manzil:</strong>
+                        <p>Andijon shahri, Universitet ko‘chasi, 129-uy (Andijon davlat universiteti)</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Kafedra mudiri telefoni:</strong>
+                        <p>+998 90 169 99 88</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Elektron pochta:</strong>
+                        <p>iqboljon_ovxunov@adu.uz</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Qabul vaqti:</strong>
+                        <p>Dushanba–Juma, 8:00–16:00</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="sendMessage(event)">
+                    <input type="text" placeholder="Ismingiz va familiyangiz" required>
+                    <input type="text" placeholder="Telefon raqam yoki elektron pochta" required>
+                    <textarea rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+                    <button type="submit" class="hero-btn">Xabarni yuborish</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Andijon davlat universiteti | Kompyuter injiniringi kafedrasi</p>
+        <p class="author-note">Mustaqil ish muallifi: Abubakirova Namunaxon</p>
+    </footer>
+
+    <div id="infoModal" class="modal" onclick="closeModalOutside(event)">
+        <div class="modal-content">
+            <button type="button" class="close-btn" onclick="closeModal()">✕</button>
+            <span id="modalSubtitle" class="modal-badge"></span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalMeta" class="modal-meta"></p>
+            <div class="modal-divider"></div>
+            <p id="modalBody" class="modal-body"></p>
+            <p id="modalExtra" class="modal-extra"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
